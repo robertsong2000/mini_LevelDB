@@ -1,0 +1,34 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.dylib
+
+# Database files
+*.db
+*.db.tmp
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Debug files
+*.dSYM/
+core
+core.*
+
+# Test output
+test_*.log
+valgrind.log
+
+# Coverage files
+*.gcno
+*.gcda
+*.gcov
+coverage/
+coverage.info
